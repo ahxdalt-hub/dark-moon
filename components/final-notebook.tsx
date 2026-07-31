@@ -140,7 +140,7 @@ function FinalNotebookInner({ onReveal }: FinalNotebookProps) {
               <p>I've also been wondering... am I doing something wrong now? I know I made mistakes in the past, and I'm truly sorry for them. But today, is there something I still don't see? Is there something I could change? If there is, I wish you'd tell me instead of leaving me to guess.</p>
               <p>I was never upset because your replies came late.</p>
               <p>I was hurt because they felt distant.</p>
-              <p>I could wait hours, even days, just to hear from you. It wasn't the waiting that mattered—it was opening your message and feeling like there was a thousand miles between us.</p>
+              <p>I could wait hours, even days, just to hear from you. It wasn't the waiting that mattered,it was opening your message and feeling like there was a thousand miles between us.</p>
               <p>Whenever I tried to ask if something was wrong, or why things felt different, the conversation would quietly fade away. You'd say you were too tired to explain, and I respected that. But after a while, I realized I was trying to understand someone who never let me know what was happening inside.</p>
               <p>I'm not someone who can read minds.</p>
               <p>If you're hurting, confused, or simply don't feel the same anymore... I can accept the truth.</p>
