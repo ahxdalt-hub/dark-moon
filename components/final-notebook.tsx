@@ -151,7 +151,7 @@ function FinalNotebookInner({ onReveal }: FinalNotebookProps) {
               <p>I honestly don't know.</p>
               <p>What I do know is this:</p>
               <p>Even after everything, I couldn't simply decide to stop caring.</p>
-              <p>I never made this to change your mind.</p>
+              <p> I also want you to know something... leaving was never something I truly wanted. I never hated you, even during the moments when things felt difficult between us. I was hurt, confused, and trying to understand everything, but deep down I never wanted to become someone who walked away without caring.</p>              <p>I never made this to change your mind.</p>
               <p>I never made it to ask for another chance.</p>
               <p>I only wanted to leave behind something honest,something that says what I never really managed to say.</p>
               <p>Some people become chapters.</p>
